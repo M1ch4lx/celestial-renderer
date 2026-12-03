@@ -1,0 +1,11 @@
+{
+  "name": "celestial-renderer",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "vulkan-headers",
+    "vulkan-loader",
+    "glfw3",
+    "glm"
+  ],
+  "builtin-baseline": "693ddcaf46f18fa9db0ace1ff4a1b764630fc626"
+}

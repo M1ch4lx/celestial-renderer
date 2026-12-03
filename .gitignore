@@ -1,0 +1,30 @@
+
+# Build directories
+/build/
+/out/
+
+# vcpkg generated files
+/vcpkg_installed/
+
+# Local CMake configuration
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# Compiled binaries
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.spv
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
